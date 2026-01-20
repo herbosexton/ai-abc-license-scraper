@@ -1,0 +1,14 @@
+# Core
+openai
+python-dotenv
+
+# Web scraping
+requests
+beautifulsoup4
+
+# Selenium (for JavaScript-rendered pages)
+selenium
+webdriver-manager
+
+# Jupyter/IPython
+ipython

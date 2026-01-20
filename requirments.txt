@@ -1,5 +1,7 @@
 openai
 python-dotenv
-request
+requests
 beautifulsoup4
 ipython
+selenium
+webdriver-manager
